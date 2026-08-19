@@ -1,0 +1,53 @@
+/* --- ETIQUETAS (Textos normales) --- */
+.etiqueta {
+    -fx-font-size: 16px;
+    -fx-text-fill: #E2E8F0; /* Un gris azulado muy claro, se ve más elegante que el blanco puro */
+}
+
+/* --- CAMPOS DE TEXTO (TextField / PasswordField) --- */
+.campo {
+    -fx-background-color: #1E293B; /* Un azul oscuro mate y limpio */
+    -fx-border-color: #334155; /* Borde sutil que no hace ruido visual */
+    -fx-border-width: 1px; /* Más delgado para un look minimalista */
+    -fx-text-fill: white;
+    -fx-border-radius: 6px;
+    -fx-background-radius: 6px;
+    -fx-padding: 8px; /* Un poco de espacio interno para que el texto respire */
+}
+
+/* Efecto cuando el usuario hace clic para escribir en el campo */
+.campo:focused {
+    -fx-border-color: #38BDF8; /* Azul brillante/neón al seleccionar el campo */
+    -fx-border-width: 2px;
+}
+
+/* --- BOTÓN PRINCIPAL DE LOGIN --- */
+/* (Junté las propiedades de tu antigua clase .link asumiendo que eran para el botón) */
+#btn-login {
+    -fx-background-color: #2563EB; /* Un azul frío y moderno */
+    -fx-text-fill: white;
+    -fx-font-size: 16px;
+    -fx-font-weight: bold;
+    -fx-background-radius: 6px;
+    -fx-border-radius: 6px;
+    -fx-padding: 10px 20px;
+    -fx-cursor: hand; /* El cursor cambia a la "manito" de clic */
+}
+
+#btn-login:hover {
+    -fx-background-color: #1D4ED8; /* Un azul un poco más profundo al pasar el mouse */
+}
+
+#btn-login:pressed {
+    -fx-background-color: black; /* Negro puro al hacer clic, como solicitaste */
+    -fx-text-fill: #38BDF8; /* Las letras se vuelven azul brillante para contrastar con el negro */
+}
+
+/* --- ENLACES DE TEXTO --- */
+/* Si usas un Hyperlink de JavaFX para algo como "Olvidé mi contraseña" */
+.link {
+    -fx-text-fill: #38BDF8;
+    -fx-font-size: 14px;
+    -fx-underline: true; /* Subrayado clásico de enlace */
+    -fx-cursor: hand;
+}

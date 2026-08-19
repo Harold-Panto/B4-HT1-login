@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import javafx.geometry.Insets?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Hyperlink?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.image.Image?>
+<?import javafx.scene.image.ImageView?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="420.0" prefWidth="320.0" stylesheets="@../resources/styles/LoginStyles.css" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1">
+   <children>
+      <VBox alignment="TOP_CENTER" prefHeight="470.0" prefWidth="100.0" style="-fx-background-color: #000000;">
+         <children>
+            <ImageView fitHeight="150.0" fitWidth="150.0" pickOnBounds="true" preserveRatio="true">
+               <image>
+                  <Image url="@../utils/Image/waa.png" />
+               </image>
+               <VBox.margin>
+                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+               </VBox.margin>
+            </ImageView>
+            <Label styleClass="etiqueta" text="INGRESE SU NOMBRE DE USUARIO O CORREO" />
+            <TextField styleClass="campo" />
+            <Label styleClass="etiqueta" text="INGRESE SU CONTRASEÑA" />
+            <PasswordField styleClass="campo" />
+            <HBox alignment="CENTER" prefHeight="28.0" prefWidth="290.0">
+               <children>
+                  <Hyperlink prefHeight="10.0" prefWidth="264.0" styleClass="link" text="no tienes cuenta?, registrate" />
+               </children>
+            </HBox>
+            <Button id="btn-login" mnemonicParsing="false" text="Iniciar Sesión" />
+         </children>
+      </VBox>
+   </children>
+   <padding>
+      <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+   </padding>
+</VBox>
