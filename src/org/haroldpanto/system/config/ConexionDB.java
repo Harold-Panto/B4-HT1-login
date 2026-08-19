@@ -1,19 +1,16 @@
-/*
- * Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
- * Click nbfs://nbhost/SystemFileSystem/Templates/Classes/Class.java to edit this template
- */
+
 package org.haroldpanto.system.config;
 
 import java.sql.DriverManager;
 import java.sql.Connection;
 import java.sql.SQLException;
 
-public class ConectionDB {
+public class ConexionDB {
 
-    private static ConectionDB instanciaConectionDB;
+    private static ConexionDB instanciaConectionDB;
     private Connection connection;
 
-    private ConectionDB() {
+    private ConexionDB() {
         try {
             Class.forName("com.mysql.cj.jdbc.Driver");
             connection = DriverManager.getConnection("jdbc;mysql://"
@@ -31,11 +28,19 @@ public class ConectionDB {
 
     }
 
-    public ConectionDB instanciaConectionDB() {
+    public ConexionDB getInstanciaConectionDB() {
         if (instanciaConectionDB == null) {
-            instanciaConectionDB = new ConectionDB();
+            instanciaConectionDB = new ConexionDB();
         }
         return instanciaConectionDB;
+    }
+
+    public Connection getConnection() {
+        return connection;
+    }
+
+    public void setConnection(Connection connection) {
+        this.connection = connection;
     }
 
 }
