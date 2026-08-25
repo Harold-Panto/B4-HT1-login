@@ -20,7 +20,7 @@
                   <Image url="@../utils/Image/waa.png" />
                </image>
                <VBox.margin>
-                  <Insets bottom="15.0" left="15.0" right="15.0" top="15.0" />
+                  <Insets />
                </VBox.margin>
             </ImageView>
             <Label alignment="CENTER" styleClass="etiqueta" text="INGRESE SU NOMBRE DE USUARIO O CORREO" />
