@@ -1,53 +1,105 @@
+/* ===================================================
+   ESTILO JAVAFX LOGIN (Tema Slate / Azul Neón)
+   =================================================== */
+
+/* Fondo principal de la ventana */
+.login-root {
+    -fx-background-color: #0F172A; /* Azul noche muy oscuro */
+    -fx-alignment: center;
+    -fx-padding: 30px;
+}
+
+/* Tarjeta / Contenedor central (VBox interior) */
+.login-card {
+    -fx-background-color: #1E293B; /* Azul pizarra mate */
+    -fx-background-radius: 10px;
+    -fx-border-color: #334155;
+    -fx-border-width: 1px;
+    -fx-border-radius: 10px;
+    -fx-padding: 30px 25px;
+    -fx-spacing: 12px;
+    -fx-alignment: center-left;
+    -fx-max-width: 360px;
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 15, 0, 0, 6);
+}
+
+/* Imagen / Logo */
+.login-image {
+    -fx-alignment: center;
+}
+
 /* --- ETIQUETAS (Textos normales) --- */
 .etiqueta {
-    -fx-font-size: 16px;
-    -fx-text-fill: #E2E8F0; /* Un gris azulado muy claro, se ve más elegante que el blanco puro */
+    -fx-font-size: 14px;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-text-fill: #E2E8F0; /* Gris azulado claro */
+    -fx-padding: 4px 0 0 0;
 }
 
 /* --- CAMPOS DE TEXTO (TextField / PasswordField) --- */
 .campo {
-    -fx-background-color: #1E293B; /* Un azul oscuro mate y limpio */
-    -fx-border-color: #334155; /* Borde sutil que no hace ruido visual */
-    -fx-border-width: 1px; /* Más delgado para un look minimalista */
-    -fx-text-fill: white;
+    -fx-background-color: #0F172A; /* Fondo más oscuro para contrastar con la tarjeta */
+    -fx-border-color: #334155;
+    -fx-border-width: 1px;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: #64748B;
     -fx-border-radius: 6px;
     -fx-background-radius: 6px;
-    -fx-padding: 8px; /* Un poco de espacio interno para que el texto respire */
+    -fx-padding: 8px 12px;
+    -fx-font-size: 13px;
 }
 
-/* Efecto cuando el usuario hace clic para escribir en el campo */
 .campo:focused {
-    -fx-border-color: #38BDF8; /* Azul brillante/neón al seleccionar el campo */
-    -fx-border-width: 2px;
+    -fx-border-color: #38BDF8; /* Azul brillante / Neón */
+    -fx-border-width: 1px;
+    -fx-effect: dropshadow(three-pass-box, rgba(56, 189, 248, 0.35), 8, 0, 0, 0);
+}
+
+/* --- CONTENEDOR INFERIOR (HBox) --- */
+.login-footer-box {
+    -fx-alignment: center-left;
+    -fx-padding: 6px 0 0 0;
+}
+
+/* --- ENLACES DE TEXTO (Hyperlink) --- */
+.link {
+    -fx-text-fill: #38BDF8;
+    -fx-font-size: 12px;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-underline: false;
+    -fx-border-color: transparent;
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.link:hover {
+    -fx-text-fill: #7DD3FC;
+    -fx-underline: true;
+}
+
+.link:visited {
+    -fx-text-fill: #38BDF8;
 }
 
 /* --- BOTÓN PRINCIPAL DE LOGIN --- */
-/* (Junté las propiedades de tu antigua clase .link asumiendo que eran para el botón) */
 #btn-login {
-    -fx-background-color: #2563EB; /* Un azul frío y moderno */
+    -fx-background-color: #2563EB; /* Azul frío moderno */
     -fx-text-fill: white;
-    -fx-font-size: 16px;
+    -fx-font-size: 14px;
     -fx-font-weight: bold;
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
     -fx-background-radius: 6px;
     -fx-border-radius: 6px;
-    -fx-padding: 10px 20px;
-    -fx-cursor: hand; /* El cursor cambia a la "manito" de clic */
+    -fx-padding: 9px 20px;
+    -fx-cursor: hand;
 }
 
 #btn-login:hover {
-    -fx-background-color: #1D4ED8; /* Un azul un poco más profundo al pasar el mouse */
+    -fx-background-color: #1D4ED8;
 }
 
 #btn-login:pressed {
-    -fx-background-color: black; /* Negro puro al hacer clic, como solicitaste */
-    -fx-text-fill: #38BDF8; /* Las letras se vuelven azul brillante para contrastar con el negro */
-}
-
-/* --- ENLACES DE TEXTO --- */
-/* Si usas un Hyperlink de JavaFX para algo como "Olvidé mi contraseña" */
-.link {
+    -fx-background-color: #000000;
     -fx-text-fill: #38BDF8;
-    -fx-font-size: 14px;
-    -fx-underline: true; /* Subrayado clásico de enlace */
-    -fx-cursor: hand;
 }

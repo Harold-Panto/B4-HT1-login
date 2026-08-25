@@ -39,10 +39,15 @@ public class ViewFactory {
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setTitle("LOGIN DE USUARIOS");
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setResizable(false);
                         SceneManager.getInstanciaSceneManager().getStagePrincipal().getIcons().add(new Image(ClasePrincipal.class.getResourceAsStream("/org/haroldpanto/system/utils/Image/pibble.jpg")));
-                     scene = loadFileFXML("viewLogin.fxml", 300, 400);
+                     scene = loadFileFXML("viewLogin.fxml", 450, 600);
+                }
+                  case "register" -> {
+                    SceneManager.getInstanciaSceneManager().getStagePrincipal().setTitle("REGISTRO USUARIO");
+                    SceneManager.getInstanciaSceneManager().getStagePrincipal().setResizable(false);
+                    scene = loadFileFXML("RegisterView.fxml", 450, 600);
                 }
                     default ->
-                    scene = loadFileFXML("viewLogin.fxml", 300, 400);
+                    scene = loadFileFXML("viewLogin.fxml", 450, 600);
                 }
                
             SceneManager.getInstanciaSceneManager().changeScene(scene);
@@ -57,4 +62,9 @@ public class ViewFactory {
     public void viewLogin() {
         loadScene("login");
     }
+    
+    public void viewRegister() {
+        loadScene("register");
+    }
+    
 }

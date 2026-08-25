@@ -1,4 +1,3 @@
-
 package org.haroldpanto.system.config;
 
 import java.sql.DriverManager;
@@ -7,40 +6,61 @@ import java.sql.SQLException;
 
 public class ConexionDB {
 
-    private static ConexionDB instanciaConectionDB;
+    private static ConexionDB instanciaConexionDB;
+
     private Connection connection;
 
-    private ConexionDB() {
+    public ConexionDB() {
+
         try {
+
             Class.forName("com.mysql.cj.jdbc.Driver");
-            connection = DriverManager.getConnection("jdbc;mysql://"
-                    + Enviroment.LOCATION_SERVICE + "/"
-                    + Enviroment.DATA_BASE,
-                    Enviroment.USER,
-                    Enviroment.PASSWORD);
+
+            connection
+                    = DriverManager
+                            .getConnection(
+                                    "jdbc:mysql://" + Enviroment.LOCATION_SERVICE + "/" + Enviroment.DATA_BASE,
+                                    Enviroment.USER,
+                                    Enviroment.PASSWORD);
+
         } catch (ClassNotFoundException classNotFound) {
+
             System.out.println("Error de clase no encontrada");
-        } catch( SQLException sqlException){
+
+        } catch (SQLException sqlException) {
+
             System.out.println("Error de conexion sql");
-        } catch(Exception e){
-            System.out.println("Error padre"+e.getMessage());
+
+        } catch (Exception e) {
+
+            System.out.println("Error padre: " + e.getMessage());
+
         }
 
     }
 
-    public ConexionDB getInstanciaConectionDB() {
-        if (instanciaConectionDB == null) {
-            instanciaConectionDB = new ConexionDB();
+    public static ConexionDB getInstanciaConexionDB() {
+
+        if (instanciaConexionDB == null) {
+
+            instanciaConexionDB = new ConexionDB();
+
         }
-        return instanciaConectionDB;
+
+        return instanciaConexionDB;
+
     }
 
     public Connection getConnection() {
+
         return connection;
+
     }
 
     public void setConnection(Connection connection) {
+
         this.connection = connection;
+
     }
 
 }

@@ -10,7 +10,7 @@ public class UserRepository  implements UserIterface{
 
     private CallableStatement callSP;
 
-    private ConexionDB conexionDB = ConexionDB.getInstanciaConectionDB;
+   private ConexionDB conexionDB = ConexionDB.getInstanciaConexionDB();
     
     @Override
     public void create(User user){
