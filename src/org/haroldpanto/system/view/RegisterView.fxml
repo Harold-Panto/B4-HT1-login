@@ -5,6 +5,8 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.PasswordField?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Bloom?>
+<?import javafx.scene.effect.Glow?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.ColumnConstraints?>
@@ -13,18 +15,17 @@
 <?import javafx.scene.layout.RowConstraints?>
 <?import javafx.scene.layout.VBox?>
 
-
-<VBox maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" spacing="10.0" style="-fx-background-color: #48cae4;" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.haroldpanto.system.controller.RegisterUserController">
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="600.0" prefWidth="400.0" spacing="10.0" styleClass="register-root" stylesheets="@../resources/styles/RegisterView.css" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.haroldpanto.system.controller.RegisterUserController">
    <padding>
       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />
    </padding>
    <children>
-      <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+      <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true" styleClass="register-image">
          <image>
-            <Image url="@../utils/Image/pibble.jpg" />
+            <Image url="@../utils/Image/waa.png" />
          </image>
       </ImageView>
-      <GridPane styleClass="form-register" stylesheets="@../resources/styles/RegisterView.css">
+      <GridPane styleClass="register-grid" stylesheets="@../resources/styles/RegisterView.css">
         <columnConstraints>
           <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
           <ColumnConstraints hgrow="SOMETIMES" minWidth="10.0" prefWidth="100.0" />
@@ -38,25 +39,34 @@
           <RowConstraints minHeight="10.0" prefHeight="30.0" vgrow="SOMETIMES" />
         </rowConstraints>
          <children>
-            <Label text="USUARIO" />
-            <Label text="NOMBRE" GridPane.rowIndex="1" />
-            <Label text="APELLIDO" GridPane.rowIndex="2" />
-            <Label text="CORREO" GridPane.rowIndex="3" />
-            <Label text="CLAVE" GridPane.rowIndex="4" />
-            <Label text="CONFIRMAR CLAVE" GridPane.rowIndex="5" />
-            <PasswordField fx:id="pwdConfirmPassword" GridPane.columnIndex="1" GridPane.rowIndex="5" />
-            <PasswordField fx:id="pwdPassword" GridPane.columnIndex="1" GridPane.rowIndex="4" />
-            <TextField fx:id="txtEmail" GridPane.columnIndex="1" GridPane.rowIndex="3" />
-            <TextField fx:id="txtLastName" GridPane.columnIndex="1" GridPane.rowIndex="2" />
-            <TextField fx:id="txtName" GridPane.columnIndex="1" GridPane.rowIndex="1" />
-            <TextField fx:id="txtUser" GridPane.columnIndex="1" />
+            <Label styleClass="etiquetar" text="USUARIO" />
+            <Label styleClass="etiquetar" text="NOMBRE" GridPane.rowIndex="1" />
+            <Label styleClass="etiquetar" text="APELLIDO" GridPane.rowIndex="2" />
+            <Label styleClass="etiquetar" text="CORREO" GridPane.rowIndex="3" />
+            <Label styleClass="etiquetar" text="CLAVE" GridPane.rowIndex="4" />
+            <Label styleClass="etiquetar" text="CONFIRMAR CLAVE" GridPane.rowIndex="5" />
+            <PasswordField fx:id="pwdConfirmPassword" styleClass="campor" GridPane.columnIndex="1" GridPane.rowIndex="5" />
+            <PasswordField fx:id="pwdPassword" styleClass="campor" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+            <TextField fx:id="txtEmail" styleClass="campor" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+            <TextField fx:id="txtLastName" styleClass="campor" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+            <TextField fx:id="txtName" styleClass="campor" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+            <TextField fx:id="txtUser" styleClass="campor" GridPane.columnIndex="1">
+               <effect>
+                  <Bloom />
+               </effect></TextField>
          </children>
+         <effect>
+            <Glow />
+         </effect>
       </GridPane>
-      <HBox prefHeight="100.0" prefWidth="200.0">
+      <HBox alignment="CENTER" prefHeight="100.0" prefWidth="200.0" spacing="10.0">
          <children>
             <Button fx:id="btnCancel" mnemonicParsing="false" onMouseClicked="#onCancel" text="CANCEL" />
             <Button fx:id="btnCreateUser" mnemonicParsing="false" onMouseClicked="#onCreateUser" text="CREAR USUARIO" />
          </children>
+         <VBox.margin>
+            <Insets />
+         </VBox.margin>
       </HBox>
    </children>
 </VBox>

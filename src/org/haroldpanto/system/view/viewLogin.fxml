@@ -6,6 +6,7 @@
 <?import javafx.scene.control.Label?>
 <?import javafx.scene.control.PasswordField?>
 <?import javafx.scene.control.TextField?>
+<?import javafx.scene.effect.Glow?>
 <?import javafx.scene.image.Image?>
 <?import javafx.scene.image.ImageView?>
 <?import javafx.scene.layout.HBox?>
@@ -13,28 +14,28 @@
 
 <VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="440.0" spacing="10.0" styleClass="login-root" stylesheets="@../resources/styles/LoginStyles.css" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.haroldpanto.system.controller.LoginController">
    <children>
+      <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
+         <image>
+            <Image url="@../utils/Image/waa.png" />
+         </image>
+      </ImageView>
       <VBox alignment="CENTER" prefHeight="470.0" prefWidth="100.0" styleClass="login-card">
          <children>
-            <ImageView fitHeight="150.0" fitWidth="150.0" nodeOrientation="INHERIT" pickOnBounds="true" preserveRatio="true" styleClass="login-image">
-               <image>
-                  <Image url="@../utils/Image/waa.png" />
-               </image>
-               <VBox.margin>
-                  <Insets />
-               </VBox.margin>
-            </ImageView>
             <Label alignment="CENTER" styleClass="etiqueta" text="INGRESE SU NOMBRE DE USUARIO O CORREO" />
             <TextField styleClass="campo" />
             <Label alignment="CENTER" styleClass="etiqueta" text="INGRESE SU CONTRASEÑA" />
             <PasswordField styleClass="campo" />
             <HBox alignment="CENTER" prefHeight="28.0" prefWidth="290.0" styleClass="login-footer-box">
                <children>
-                  <Hyperlink alignment="CENTER" contentDisplay="CENTER" onMouseClicked="#onRegister" prefHeight="10.0" prefWidth="264.0" styleClass="link" text="no tienes cuenta?, registrate" />
+                  <Hyperlink alignment="CENTER" contentDisplay="CENTER" onMouseClicked="#onRegister" prefHeight="17.0" prefWidth="325.0" styleClass="link" text="no tienes cuenta?, registrate" />
                </children>
             </HBox>
-            <Button id="btn-login" mnemonicParsing="false" text="Iniciar Sesión" />
          </children>
+         <effect>
+            <Glow />
+         </effect>
       </VBox>
+      <Button id="btn-login" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" text="Iniciar Sesión" />
    </children>
    <padding>
       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />

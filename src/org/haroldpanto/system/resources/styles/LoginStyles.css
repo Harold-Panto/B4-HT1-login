@@ -5,7 +5,6 @@
 /* Fondo principal de la ventana */
 .login-root {
     -fx-background-color: #0F172A; /* Azul noche muy oscuro */
-    -fx-alignment: center;
     -fx-padding: 30px;
 }
 
