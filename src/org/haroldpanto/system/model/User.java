@@ -31,8 +31,8 @@ public class User {
         
         
 
-    public User(String idUser, String email, String name, String lastName, String user) {
-        this.idUser = idUser;
+    public User(String password, String email, String name, String lastName, String user) {
+        this.password = password;
         this.email = email;
         this.name = name;
         this.lastName = lastName;

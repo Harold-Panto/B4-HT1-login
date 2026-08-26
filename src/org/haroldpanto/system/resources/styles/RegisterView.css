@@ -1,42 +1,83 @@
-campor {
-    -fx-background-color: #0F172A; /* Fondo más oscuro para contrastar con la tarjeta */
-    -fx-border-color: #334155;
-    -fx-border-width: 1px;
-    -fx-text-fill: #FFFFFF;
-    -fx-prompt-text-fill: #64748B;
-    -fx-border-radius: 6px;
-    -fx-background-radius: 6px;
-    -fx-padding: 8px 12px;
-    -fx-font-size: 13px;
-}
+/* ===================================================
+   ESTILO JAVAFX REGISTRO (Glassmorphism Opaco)
+   =================================================== */
 
-.campor:focused {
-    -fx-border-color: #38BDF8; /* Azul brillante / Neón */
-    -fx-border-width: 1px;
-    -fx-effect: dropshadow(three-pass-box, rgba(56, 189, 248, 0.35), 8, 0, 0, 0);
-}
-
+/* Fondo principal de la ventana (Misma imagen de playa) */
 .register-root {
-    -fx-background-color: #0F172A; /* Azul noche muy oscuro */
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
     -fx-alignment: center;
     -fx-padding: 30px;
 }
 
+/* Tarjeta / Contenedor central (GridPane de Cristal) */
 .register-grid {
-    -fx-background-color: #1E293B;
-    -fx-background-radius: 12px;
-    -fx-border-color: #38BDF8;
-    -fx-border-width: 1px;
-    -fx-border-radius: 12px;
-    -fx-padding: 25px 30px;
+    /* Degradado sutil para simular el vidrio */
+    -fx-background-color: linear-gradient(to bottom right, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.35));
+    -fx-background-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 20px;
+    -fx-padding: 30px 40px;
     -fx-hgap: 15px;
-    -fx-vgap: 12px;
-    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.35), 15, 0, 0, 6);
+    -fx-vgap: 15px;
+    /* Sombra para separar la tarjeta del fondo */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 30, 0, 0, 10);
 }
 
+/* --- ETIQUETAS (Textos) --- */
 .etiquetar {
-    -fx-font-size: 14px;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-    -fx-text-fill: #E2E8F0; /* Gris azulado claro */
+    -fx-font-family: "Arial", "Segoe UI", sans-serif;
+    -fx-font-size: 14px; /* Letra un poco más grande */
+    -fx-font-weight: bold; /* Letra más ancha/gruesa */
+    -fx-text-fill: #FFFFFF;
     -fx-padding: 4px 0 0 0;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 3, 0.5, 0, 1);
+}
+
+/* --- CAMPOS DE TEXTO --- */
+.campor {
+    -fx-background-color: rgba(0, 0, 0, 0.25); 
+    -fx-border-color: rgba(255, 255, 255, 0.15); 
+    -fx-border-width: 1px;
+    -fx-text-fill: #FFFFFF;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.6); /* Placeholder un poco más claro */
+    -fx-border-radius: 25px; 
+    -fx-background-radius: 25px;
+    -fx-padding: 10px 18px;
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px; /* Tamaño de letra al escribir */
+    -fx-font-weight: bold; /* Texto más grueso al escribir */
+}
+
+.campor:focused {
+    -fx-background-color: rgba(0, 0, 0, 0.4);
+    -fx-border-color: rgba(255, 255, 255, 0.5);
+}
+
+/* --- BOTONES (Efecto Glass) --- */
+#btnCancel, #btnCreateUser {
+    -fx-background-color: rgba(255, 255, 255, 0.25); 
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 16px; /* Botones con texto más grande */
+    -fx-font-weight: 800; /* Negrita extra ancha */
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-border-color: rgba(255, 255, 255, 0.6); 
+    -fx-border-width: 1.5px;
+    -fx-padding: 10px 40px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0, 0, 4);
+}
+
+#btnCancel:hover, #btnCreateUser:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.45);
+    -fx-border-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 15, 0, 0, 0);
+}
+
+#btnCancel:pressed, #btnCreateUser:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
 }

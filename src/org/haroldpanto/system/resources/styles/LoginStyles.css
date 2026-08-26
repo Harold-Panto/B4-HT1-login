@@ -1,25 +1,28 @@
 /* ===================================================
-   ESTILO JAVAFX LOGIN (Tema Slate / Azul Neón)
+   ESTILO JAVAFX LOGIN (Glassmorphism Opaco y Arial)
    =================================================== */
 
 /* Fondo principal de la ventana */
 .login-root {
-    -fx-background-color: #0F172A; /* Azul noche muy oscuro */
-    -fx-padding: 30px;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
 }
 
-/* Tarjeta / Contenedor central (VBox interior) */
+/* Tarjeta / Contenedor central (Fondo más opaco) */
 .login-card {
-    -fx-background-color: #1E293B; /* Azul pizarra mate */
-    -fx-background-radius: 10px;
-    -fx-border-color: #334155;
-    -fx-border-width: 1px;
-    -fx-border-radius: 10px;
-    -fx-padding: 30px 25px;
-    -fx-spacing: 12px;
-    -fx-alignment: center-left;
+    /* Degradado sutil para simular el brillo del vidrio */
+    -fx-background-color: linear-gradient(to bottom right, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.35));
+    -fx-background-radius: 20px;
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-border-width: 1.5px;
+    -fx-border-radius: 20px;
+    -fx-padding: 40px 30px;
+    -fx-spacing: 15px;
+    -fx-alignment: center;
     -fx-max-width: 360px;
-    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 15, 0, 0, 6);
+    /* Sombra oscura y amplia para separar el cristal del fondo de la playa */
+    -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 30, 0, 0, 10);
 }
 
 /* Imagen / Logo */
@@ -27,78 +30,81 @@
     -fx-alignment: center;
 }
 
-/* --- ETIQUETAS (Textos normales) --- */
+/* --- ETIQUETAS (Textos) --- */
 .etiqueta {
-    -fx-font-size: 14px;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-    -fx-text-fill: #E2E8F0; /* Gris azulado claro */
-    -fx-padding: 4px 0 0 0;
+    -fx-font-family: "Arial", "Segoe UI", sans-serif;
+    -fx-font-size: 14px; /* Letra más grande */
+    -fx-font-weight: bold; /* Letra más gruesa */
+    -fx-text-fill: #FFFFFF;
+    -fx-padding: 0 0 2px 5px;
+    /* Sombra para que el texto resalte contra fondos claros */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 3, 0.5, 0, 1); 
 }
 
-/* --- CAMPOS DE TEXTO (TextField / PasswordField) --- */
+/* --- CAMPOS DE TEXTO (Hundidos y oscuros) --- */
 .campo {
-    -fx-background-color: #0F172A; /* Fondo más oscuro para contrastar con la tarjeta */
-    -fx-border-color: #334155;
+    -fx-background-color: rgba(0, 0, 0, 0.25); /* Fondo oscuro translúcido */
+    -fx-border-color: rgba(255, 255, 255, 0.15); /* Borde casi invisible */
     -fx-border-width: 1px;
     -fx-text-fill: #FFFFFF;
-    -fx-prompt-text-fill: #64748B;
-    -fx-border-radius: 6px;
-    -fx-background-radius: 6px;
-    -fx-padding: 8px 12px;
-    -fx-font-size: 13px;
+    -fx-prompt-text-fill: rgba(255, 255, 255, 0.6);
+    -fx-border-radius: 25px; /* Forma de píldora redonda */
+    -fx-background-radius: 25px;
+    -fx-padding: 10px 18px;
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: bold; /* Texto más ancho al escribir */
 }
 
+/* Cuando el usuario hace clic en el campo */
 .campo:focused {
-    -fx-border-color: #38BDF8; /* Azul brillante / Neón */
-    -fx-border-width: 1px;
-    -fx-effect: dropshadow(three-pass-box, rgba(56, 189, 248, 0.35), 8, 0, 0, 0);
+    -fx-background-color: rgba(0, 0, 0, 0.4);
+    -fx-border-color: rgba(255, 255, 255, 0.5);
 }
 
-/* --- CONTENEDOR INFERIOR (HBox) --- */
+/* --- CONTENEDOR INFERIOR --- */
 .login-footer-box {
-    -fx-alignment: center-left;
-    -fx-padding: 6px 0 0 0;
+    -fx-alignment: center;
+    -fx-padding: 15px 0 0 0;
 }
 
 /* --- ENLACES DE TEXTO (Hyperlink) --- */
 .link {
-    -fx-text-fill: #38BDF8;
-    -fx-font-size: 12px;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-    -fx-underline: false;
-    -fx-border-color: transparent;
-    -fx-background-color: transparent;
-    -fx-padding: 0;
+    -fx-text-fill: rgba(255, 255, 255, 0.95);
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px; /* Subimos el tamaño */
+    -fx-font-weight: bold; /* Le damos peso/grosor */
     -fx-cursor: hand;
+    /* Sombra oscura fuerte para que resalte sobre cualquier color de la playa */
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.9), 4, 0.6, 0, 1);
 }
 
 .link:hover {
-    -fx-text-fill: #7DD3FC;
+    -fx-text-fill: #FFFFFF;
     -fx-underline: true;
-}
-
-.link:visited {
-    -fx-text-fill: #38BDF8;
+    /* Efecto de brillo blanco al pasar el ratón */
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 10, 0.2, 0, 0); 
 }
 
 /* --- BOTÓN PRINCIPAL DE LOGIN --- */
 #btn-login {
-    -fx-background-color: #2563EB; /* Azul frío moderno */
-    -fx-text-fill: white;
-    -fx-font-size: 14px;
-    -fx-font-weight: bold;
-    -fx-font-family: "Segoe UI", Arial, sans-serif;
-    -fx-background-radius: 6px;
-    -fx-border-radius: 6px;
-    -fx-padding: 9px 20px;
+    -fx-background-color: rgba(255, 255, 255, 0.85); 
+    -fx-text-fill: #1a1a1a; 
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 16px; /* Más grande */
+    -fx-font-weight: 800; /* Negrita extra gruesa */
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-padding: 10px 40px;
     -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.25), 10, 0, 0, 4);
 }
 
 #btn-login:hover {
-    -fx-background-color: #1D4ED8;
+    -fx-background-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.5), 15, 0, 0, 0);
 }
 
 #btn-login:pressed {
-    -fx-background-color: #000000;
-    -fx-text-fill: #38BDF8;
+    -fx-background-color: rgba(255, 255, 255, 0.6);
 }
