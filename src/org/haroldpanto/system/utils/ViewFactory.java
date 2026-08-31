@@ -38,33 +38,40 @@ public class ViewFactory {
                 case "login" -> {
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setTitle("LOGIN DE USUARIOS");
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setResizable(false);
-                        SceneManager.getInstanciaSceneManager().getStagePrincipal().getIcons().add(new Image(ClasePrincipal.class.getResourceAsStream("/org/haroldpanto/system/utils/Image/pibble.jpg")));
-                     scene = loadFileFXML("viewLogin.fxml", 450, 600);
+                    SceneManager.getInstanciaSceneManager().getStagePrincipal().getIcons().add(new Image(ClasePrincipal.class.getResourceAsStream("/org/haroldpanto/system/utils/Image/pibble2.png")));
+                    scene = loadFileFXML("viewLogin.fxml", 450, 600);
                 }
-                  case "register" -> {
+                case "register" -> {
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setTitle("REGISTRO USUARIO");
                     SceneManager.getInstanciaSceneManager().getStagePrincipal().setResizable(false);
                     scene = loadFileFXML("RegisterView.fxml", 450, 600);
                 }
-                    default ->
-                    scene = loadFileFXML("viewLogin.fxml", 450, 600);
+                case "mainMenu" -> {
+                    SceneManager.getInstanciaSceneManager().getStagePrincipal().setTitle("MENU PRINCIPAL");
+                    SceneManager.getInstanciaSceneManager().getStagePrincipal().setResizable(true);
+                    scene = loadFileFXML("MainMenuView.fxml", 600, 400);
                 }
-               
+                default ->
+                    scene = loadFileFXML("viewLogin.fxml", 450, 600);
+            }
+
             SceneManager.getInstanciaSceneManager().changeScene(scene);
-        } catch (NullPointerException objetoNulo){
-                System.out.println("error load scene");
+        } catch (NullPointerException objetoNulo) {
+            System.out.println("error load scene");
         }
 
-        }
-    
-    
+    }
 
     public void viewLogin() {
         loadScene("login");
     }
-    
+
     public void viewRegister() {
         loadScene("register");
     }
     
+    public void viewMainMenu(){
+        loadScene("mainMenu");
+    }
+
 }

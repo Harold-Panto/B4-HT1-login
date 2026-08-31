@@ -1,0 +1,90 @@
+/* ==========================================================
+   FONDO PRINCIPAL (Efecto Glassmorphism y Cobertura)
+   ========================================================== */
+.root, #BorderPane {
+    -fx-font-family: "Arial", "Segoe UI", sans-serif;
+    -fx-background-size: cover;
+    -fx-background-position: center center;
+    -fx-background-repeat: no-repeat;
+    -fx-background-color: #DADAE0;
+}
+
+/* ==========================================================
+   TÍTULO DE BIENVENIDA
+   ========================================================== */
+#lblBienvenido {
+    -fx-font-family: "Arial", "Segoe UI", sans-serif;
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: #FFFFFF;
+    -fx-alignment: center;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.85), 6, 0.5, 0, 2);
+}
+
+/* ==========================================================
+   BOTONES DE NAVEGACIÓN (#btnMain, #btnProfile, #btnConfig)
+   ========================================================== */
+#btnMain, 
+#btnProfile, 
+#btnConfig {
+    -fx-background-color: rgba(255, 255, 255, 0.25);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-border-color: rgba(255, 255, 255, 0.6);
+    -fx-border-width: 1.5px;
+    -fx-padding: 10px 25px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.3), 10, 0, 0, 4);
+}
+
+/* Hover de navegación */
+#btnMain:hover, 
+#btnProfile:hover, 
+#btnConfig:hover {
+    -fx-background-color: rgba(255, 255, 255, 0.45);
+    -fx-border-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 15, 0, 0, 0);
+}
+
+/* Pressed de navegación */
+#btnMain:pressed, 
+#btnProfile:pressed, 
+#btnConfig:pressed {
+    -fx-background-color: rgba(255, 255, 255, 0.15);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 5, 0, 0, 2);
+}
+
+/* ==========================================================
+   BOTÓN CERRAR SESIÓN (#btnCerrarSesion)
+   ========================================================== */
+#btnCerrarSesion {
+    -fx-background-color: rgba(255, 75, 75, 0.35);
+    -fx-text-fill: #FFFFFF;
+    -fx-font-family: "Arial", sans-serif;
+    -fx-font-size: 14px;
+    -fx-font-weight: 800;
+    -fx-background-radius: 25px;
+    -fx-border-radius: 25px;
+    -fx-border-color: rgba(255, 120, 120, 0.7);
+    -fx-border-width: 1.5px;
+    -fx-padding: 10px 25px;
+    -fx-cursor: hand;
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.35), 10, 0, 0, 4);
+}
+
+/* Hover cerrar sesión */
+#btnCerrarSesion:hover {
+    -fx-background-color: rgba(230, 40, 40, 0.7);
+    -fx-border-color: #FFFFFF;
+    -fx-effect: dropshadow(gaussian, rgba(255, 100, 100, 0.7), 15, 0, 0, 0);
+}
+
+/* Pressed cerrar sesión */
+#btnCerrarSesion:pressed {
+    -fx-background-color: rgba(180, 25, 25, 0.5);
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.4), 5, 0, 0, 2);
+}

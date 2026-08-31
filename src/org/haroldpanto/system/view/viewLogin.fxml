@@ -12,7 +12,7 @@
 <?import javafx.scene.layout.HBox?>
 <?import javafx.scene.layout.VBox?>
 
-<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="440.0" spacing="10.0" styleClass="login-root" stylesheets="@../resources/styles/LoginStyles.css" xmlns="http://javafx.com/javafx/21.0.1" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.haroldpanto.system.controller.LoginController">
+<VBox alignment="CENTER" maxHeight="-Infinity" maxWidth="-Infinity" minHeight="-Infinity" minWidth="-Infinity" prefHeight="550.0" prefWidth="440.0" spacing="10.0" styleClass="login-root" stylesheets="@../resources/styles/LoginStyles.css" xmlns="http://javafx.com/javafx/26" xmlns:fx="http://javafx.com/fxml/1" fx:controller="org.haroldpanto.system.controller.LoginController">
    <children>
       <ImageView fitHeight="150.0" fitWidth="200.0" pickOnBounds="true" preserveRatio="true">
          <image>
@@ -22,9 +22,9 @@
       <VBox alignment="CENTER" prefHeight="470.0" prefWidth="100.0" styleClass="login-card">
          <children>
             <Label alignment="CENTER" styleClass="etiqueta" text="INGRESE SU NOMBRE DE USUARIO O CORREO" />
-            <TextField styleClass="campo" />
+            <TextField fx:id="txtUser" styleClass="campo" />
             <Label alignment="CENTER" styleClass="etiqueta" text="INGRESE SU CONTRASEÑA" />
-            <PasswordField styleClass="campo" />
+            <PasswordField fx:id="pwdPassword" styleClass="campo" />
             <HBox alignment="CENTER" prefHeight="28.0" prefWidth="290.0" styleClass="login-footer-box">
                <children>
                   <Hyperlink alignment="CENTER" contentDisplay="CENTER" onMouseClicked="#onRegister" prefHeight="17.0" prefWidth="325.0" styleClass="link" text="no tienes cuenta?, registrate" />
@@ -35,7 +35,7 @@
             <Glow />
          </effect>
       </VBox>
-      <Button id="btn-login" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" text="Iniciar Sesión" />
+      <Button id="btn-login" fx:id="btnLogin" alignment="CENTER" contentDisplay="CENTER" mnemonicParsing="false" onAction="#onLogin" text="Iniciar Sesión" />
    </children>
    <padding>
       <Insets bottom="5.0" left="5.0" right="5.0" top="5.0" />

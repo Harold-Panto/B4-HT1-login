@@ -25,11 +25,15 @@ public class UserService {
             return UserStatus.FIELDS_EMPTY;
         }
         try {
-            User newUser = new User(password,email,name,lastName,user);
+            User newUser = new User(password, email, name, lastName, user);
             userRepo.create(newUser);
             return UserStatus.USER_CREATE;
         } catch (Exception e) {
             return UserStatus.ERROR_USER_CREATE;
         }
+    }
+
+    public User findUserByEmail(String email) {
+        return userRepo.findByEmail(email);
     }
 }

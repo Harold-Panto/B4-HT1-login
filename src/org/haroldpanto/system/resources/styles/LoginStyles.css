@@ -1,17 +1,14 @@
-/* ===================================================
-   ESTILO JAVAFX LOGIN (Glassmorphism Opaco y Arial)
-   =================================================== */
 
-/* Fondo principal de la ventana */
 .login-root {
     -fx-background-size: cover;
     -fx-background-position: center center;
     -fx-background-repeat: no-repeat;
+    -fx-background-color:#DADAE0;
 }
 
-/* Tarjeta / Contenedor central (Fondo más opaco) */
+
 .login-card {
-    /* Degradado sutil para simular el brillo del vidrio */
+
     -fx-background-color: linear-gradient(to bottom right, rgba(255, 255, 255, 0.55), rgba(255, 255, 255, 0.35));
     -fx-background-radius: 20px;
     -fx-border-color: rgba(255, 255, 255, 0.6);
@@ -21,78 +18,74 @@
     -fx-spacing: 15px;
     -fx-alignment: center;
     -fx-max-width: 360px;
-    /* Sombra oscura y amplia para separar el cristal del fondo de la playa */
     -fx-effect: dropshadow(three-pass-box, rgba(0, 0, 0, 0.4), 30, 0, 0, 10);
 }
 
-/* Imagen / Logo */
+
 .login-image {
     -fx-alignment: center;
 }
 
-/* --- ETIQUETAS (Textos) --- */
+
 .etiqueta {
     -fx-font-family: "Arial", "Segoe UI", sans-serif;
-    -fx-font-size: 14px; /* Letra más grande */
-    -fx-font-weight: bold; /* Letra más gruesa */
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
     -fx-text-fill: #FFFFFF;
     -fx-padding: 0 0 2px 5px;
-    /* Sombra para que el texto resalte contra fondos claros */
-    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 3, 0.5, 0, 1); 
+
+    -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.8), 3, 0.5, 0, 1);
 }
 
-/* --- CAMPOS DE TEXTO (Hundidos y oscuros) --- */
+
 .campo {
-    -fx-background-color: rgba(0, 0, 0, 0.25); /* Fondo oscuro translúcido */
-    -fx-border-color: rgba(255, 255, 255, 0.15); /* Borde casi invisible */
+    -fx-background-color: rgba(0, 0, 0, 0.25);
+    -fx-border-color: rgba(255, 255, 255, 0.15);
     -fx-border-width: 1px;
     -fx-text-fill: #FFFFFF;
     -fx-prompt-text-fill: rgba(255, 255, 255, 0.6);
-    -fx-border-radius: 25px; /* Forma de píldora redonda */
+    -fx-border-radius: 25px;
     -fx-background-radius: 25px;
     -fx-padding: 10px 18px;
     -fx-font-family: "Arial", sans-serif;
     -fx-font-size: 14px;
-    -fx-font-weight: bold; /* Texto más ancho al escribir */
+    -fx-font-weight: bold;
 }
 
-/* Cuando el usuario hace clic en el campo */
+
 .campo:focused {
     -fx-background-color: rgba(0, 0, 0, 0.4);
     -fx-border-color: rgba(255, 255, 255, 0.5);
 }
 
-/* --- CONTENEDOR INFERIOR --- */
+
 .login-footer-box {
     -fx-alignment: center;
     -fx-padding: 15px 0 0 0;
 }
 
-/* --- ENLACES DE TEXTO (Hyperlink) --- */
+
 .link {
     -fx-text-fill: rgba(255, 255, 255, 0.95);
     -fx-font-family: "Arial", sans-serif;
-    -fx-font-size: 14px; /* Subimos el tamaño */
-    -fx-font-weight: bold; /* Le damos peso/grosor */
+    -fx-font-size: 14px;
+    -fx-font-weight: bold;
     -fx-cursor: hand;
-    /* Sombra oscura fuerte para que resalte sobre cualquier color de la playa */
+
     -fx-effect: dropshadow(gaussian, rgba(0, 0, 0, 0.9), 4, 0.6, 0, 1);
 }
 
 .link:hover {
     -fx-text-fill: #FFFFFF;
     -fx-underline: true;
-    /* Efecto de brillo blanco al pasar el ratón */
-    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 10, 0.2, 0, 0); 
+    -fx-effect: dropshadow(gaussian, rgba(255, 255, 255, 0.6), 10, 0.2, 0, 0);
 }
 
-/* --- BOTÓN PRINCIPAL DE LOGIN --- */
 #btn-login {
-    -fx-background-color: rgba(255, 255, 255, 0.85); 
-    -fx-text-fill: #1a1a1a; 
+    -fx-background-color: rgba(255, 255, 255, 0.85);
+    -fx-text-fill: #1a1a1a;
     -fx-font-family: "Arial", sans-serif;
-    -fx-font-size: 16px; /* Más grande */
-    -fx-font-weight: 800; /* Negrita extra gruesa */
+    -fx-font-size: 16px;
     -fx-background-radius: 25px;
     -fx-border-radius: 25px;
     -fx-padding: 10px 40px;
